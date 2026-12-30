@@ -1,0 +1,14 @@
+{
+  "sim": {
+    "n_clients": 50,
+    "tier_battery_kj": [0.06, 0.052, 0.045],
+    "battery_recharge_j_per_round": 0.0
+  },
+  "energy": {
+    "energy_budget_per_round": 60.0
+  },
+  "compression": {
+    "use_energy_adaptation": true,
+    "energy_low_threshold": 0.2
+  }
+}
