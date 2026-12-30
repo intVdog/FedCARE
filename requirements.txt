@@ -1,0 +1,10 @@
+# FedCARE 实验代码的 Python 依赖
+#
+# 设计目标：只依赖 numpy。检测模型是论文指定的轻量 MLP，
+# 前向/反向、压缩算子（Top-k / 低秩 / 误差反馈）、分类指标
+# 全部手写实现，因此不需要 PyTorch / TensorFlow / scikit-learn / pandas。
+#
+# 安装：
+#   E:\Program_install\Anaconda\envs\FedCARE\python.exe -m pip install -r code/requirements.txt
+
+numpy>=1.26,<3.0
